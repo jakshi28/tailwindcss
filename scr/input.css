@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@source "./index.html";
+
+@theme {
+  --color-brand: #2f80ed;
+  --color-brand-dark: #1c63c7;
+  --color-ink: #1f2a44;
+  --color-muted: #5b6478;
+  --color-pale: #f5f8ff;
+  --color-sun: #ffc83d;
+  --radius-card: 16px;
+  --shadow-card: 0 8px 24px rgba(31, 42, 68, 0.08);
+}
